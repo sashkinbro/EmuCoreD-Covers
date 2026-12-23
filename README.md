@@ -1,14 +1,14 @@
 # EmuCoreD-Covers
 
 IGDB game artwork repository for **EmuCoreD**, covering Nintendo DS/DSi,
-Nintendo 3DS/New Nintendo 3DS, GameCube, Wii, Game Boy Advance, Game Boy,
+Nintendo 3DS/New Nintendo 3DS, GameCube, Wii, Wii U, Game Boy Advance, Game Boy,
 Game Boy Color, NES/Family Computer and SNES/Super Famicom.
 
 ## Platform-scoped catalog
 
-The nine separate `platforms/<platform>/index.json` manifests provide source
+The separate `platforms/<platform>/index.json` manifests provide source
 IGDB images plus transparent light and dark 3D cases. The platform keys are
-`nds`, `n3ds`, `gamecube`, `wii`, `gba`, `gb`, `gbc`, `nes` and `snes`.
+`nds`, `n3ds`, `gamecube`, `wii`, `wiiu`, `gba`, `gb`, `gbc`, `nes` and `snes`.
 Only complete flat/light/dark sets appear in these ready manifests.
 `catalogs/` preserves the full source metadata, including records without IGDB
 cover artwork. Current coverage and missing-data reasons are in
@@ -26,17 +26,18 @@ the new case profiles. No replacement artwork is generated for missing scans.
 | Nintendo 3DS / New Nintendo 3DS | 2,265 | 2,193 |
 | GameCube | 932 | 905 |
 | Wii | 3,189 | 3,098 |
+| Wii U | 1,741 | 1,699 |
 | Game Boy Advance | 2,316 | 2,091 |
 | Game Boy | 1,503 | 1,449 |
 | Game Boy Color | 1,471 | 1,390 |
 | NES / Family Computer | 2,824 | 2,528 |
 | SNES / Super Famicom | 3,096 | 2,922 |
-| **Total** | **21,689** | **20,532** |
+| **Total** | **23,430** | **22,231** |
 
-All 20,532 records with an IGDB cover image have complete sets. The remaining
-1,157 records have no cover image in IGDB's global cover field. Catalogs retain
+All 22,231 records with an IGDB cover image have complete sets. The remaining
+1,199 records have no cover image in IGDB's global cover field. Catalogs retain
 those records with explicit missing-data reports. Platform-family mappings
-preserve all 13 actual IGDB platform IDs, release regions and version identities.
+preserve all 14 actual IGDB platform IDs, release regions and version identities.
 
 See [pipeline instructions](tools/README.md) for checkpointing, reproducible
 acquisition/rendering, metadata limitations and validation. The original combined

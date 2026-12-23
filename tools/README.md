@@ -1,13 +1,13 @@
-# Nine Nintendo platform pipeline
+# Nintendo platform pipeline
 
 `multiplatform_covers.py` exhaustively pages IGDB by increasing ID, round robin across
-Nintendo DS/DSi (20/159), Nintendo 3DS/New Nintendo 3DS (37/137), GameCube (21), Wii (5), GBA (24), GB (33),
+Nintendo DS/DSi (20/159), Nintendo 3DS/New Nintendo 3DS (37/137), GameCube (21), Wii (5), Wii U (41), GBA (24), GB (33),
 GBC (22), NES/Family Computer (18/99) and SNES/Super Famicom (19/58). IDs were checked against the live IGDB platforms
 endpoint. The separate original combined index and assets remain available.
 
 Use Python 3.11+ and install Pillow and numpy (verified with Pillow 12.3.0 and
 numpy 2.5.3). The two adjacent DS/3DS renderer
-modules are copies of the application's existing approved renderers. The seven
+modules are copies of the application's existing approved renderers. The eight
 additional systems reuse their perspective geometry, shadows, light/dark cases,
 and transparent 840x1080 WebP output. Their spine labels identify the correct
 platform. Their physical front quad follows the original scan aspect ratio,
@@ -66,7 +66,7 @@ verified ROM identification database.
   preserves `+` as `plus` so ROM hacks do not collide with original titles.
 - `title_candidates`: arrays retain every ambiguous mapping for explicit client
   resolution. Each index is isolated by exact IGDB platform membership. No global
-  title fallback is safe across these nine systems.
+  title fallback is safe across these systems.
 - `serials`: verified existing DS/3DS index mappings only, classified by existing
   product-code conventions and constrained to platform membership. New consoles
   currently have no ingested verified serial/hash database. Their title matches
@@ -86,7 +86,7 @@ resolution of a low-resolution IGDB original.
 Validation decodes every referenced artifact, checks SHA256, dimensions and alpha,
 provenance against original catalog metadata, exact platform membership, complete
 pagination and safe ambiguity handling. It also checks that light and dark
-renders differ. The generated contact sheet provides visual review of all nine
+renders differ. The generated contact sheet provides visual review of all
 systems. Existing DS/3DS rendered assets are reused only when their corresponding
 flat bytes exactly match the newly fetched IGDB source and the WebP is valid.
 The legacy profile audit adds a target-console spine-signature check to this

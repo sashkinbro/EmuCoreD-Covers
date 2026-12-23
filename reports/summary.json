@@ -79,5 +79,14 @@
     "assets_pending": 0,
     "serials": 0,
     "title_collisions": 72
+  },
+  "wiiu": {
+    "catalog_games": 1741,
+    "igdb_cover_available": 1699,
+    "complete_assets": 1699,
+    "missing_igdb_cover": 42,
+    "assets_pending": 0,
+    "serials": 0,
+    "title_collisions": 70
   }
 }

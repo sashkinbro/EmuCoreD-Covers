@@ -57,6 +57,11 @@
       "slug": "wii"
     },
     {
+      "id": 41,
+      "name": "Wii U",
+      "slug": "wiiu"
+    },
+    {
       "id": 19,
       "name": "Super Nintendo Entertainment System",
       "slug": "snes"

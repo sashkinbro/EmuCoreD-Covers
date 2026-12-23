@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "total_complete_sets": 1699,
+  "platform_counts": {
+    "wiiu": 1699
+  },
+  "index_sha256": {
+    "wiiu": "4714323daaeb293deb3b29bff59f6e5c31745c87a892da88b41b0bd75fd98747"
+  },
+  "validated_at": "2026-12-23T18:52:46Z",
+  "checks": [
+    "full_image_decode",
+    "sha256",
+    "original_igdb_source",
+    "exact_platform_membership",
+    "complete_catalog_pagination",
+    "transparent_840x1080_variants",
+    "distinct_light_dark",
+    "ambiguous_title_safety"
+  ]
+}

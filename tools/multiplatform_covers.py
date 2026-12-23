@@ -30,7 +30,7 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 os.environ.setdefault('OMP_NUM_THREADS','1')
 
 PLATFORMS = {'nds': (20, 'Nintendo DS'), 'n3ds': (37, 'Nintendo 3DS'),
- 'gamecube': (21, 'Nintendo GameCube'), 'wii': (5, 'Nintendo Wii'),
+ 'gamecube': (21, 'Nintendo GameCube'), 'wii': (5, 'Nintendo Wii'), 'wiiu': (41, 'Nintendo Wii U'),
  'gba': (24, 'Game Boy Advance'), 'gb': (33, 'Game Boy'),
  'gbc': (22, 'Game Boy Color'), 'nes': (18, 'Nintendo Entertainment System'),
  'snes': (19, 'Super Nintendo Entertainment System')}
@@ -292,14 +292,14 @@ def generic_render(art, title, platform, theme):
         else:
             label=ImageOps.contain(label,(70,max_title_h),Image.Resampling.LANCZOS)
         spine.alpha_composite(label, ((105-label.width)//2,(physical_h-label.height)//2))
-    header={'gamecube':['NINTENDO','GAMECUBE'],'wii':['Nintendo','Wii'],'gba':['GAME BOY','ADVANCE'],
+    header={'gamecube':['NINTENDO','GAMECUBE'],'wii':['Nintendo','Wii'],'wiiu':['Nintendo','Wii U'],'gba':['GAME BOY','ADVANCE'],
       'gb':['GAME BOY'],'gbc':['GAME BOY','COLOR'],'nes':['NINTENDO','NES'],'snes':['SUPER','NINTENDO']}[platform]
     for i, word in enumerate(header):
         word_image = Image.new('RGBA',(max(1,int(draw.textlength(word,font=small))+2),24))
         ImageDraw.Draw(word_image).text((0,0),word,font=small,fill=text)
         word_image = ImageOps.contain(word_image,(91,24),Image.Resampling.LANCZOS)
         spine.alpha_composite(word_image,((105-word_image.width)//2,20+i*25))
-    draw.text((12,physical_h-60), platform.upper(), font=small, fill=text)
+    draw.text((12,physical_h-60), {'wiiu':'WII U'}.get(platform,platform.upper()), font=small, fill=text)
     canvas.alpha_composite(warp(spine, spine_corners))
     draw = ImageDraw.Draw(canvas)
     draw.line([(left,top),(left,bottom)], fill=(255,255,255,230) if light else (150,155,165,220), width=3)
