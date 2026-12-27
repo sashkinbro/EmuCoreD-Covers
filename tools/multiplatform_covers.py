@@ -30,7 +30,7 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 os.environ.setdefault('OMP_NUM_THREADS','1')
 
 PLATFORMS = {'nds': (20, 'Nintendo DS'), 'n3ds': (37, 'Nintendo 3DS'),
- 'gamecube': (21, 'Nintendo GameCube'), 'wii': (5, 'Nintendo Wii'), 'wiiu': (41, 'Nintendo Wii U'),
+ 'gamecube': (21, 'Nintendo GameCube'), 'wii': (5, 'Nintendo Wii'), 'wiiu': (41, 'Nintendo Wii U'), 'vb': (87, 'Virtual Boy'),
  'gba': (24, 'Game Boy Advance'), 'gb': (33, 'Game Boy'),
  'gbc': (22, 'Game Boy Color'), 'nes': (18, 'Nintendo Entertainment System'),
  'snes': (19, 'Super Nintendo Entertainment System')}
@@ -292,7 +292,7 @@ def generic_render(art, title, platform, theme):
         else:
             label=ImageOps.contain(label,(70,max_title_h),Image.Resampling.LANCZOS)
         spine.alpha_composite(label, ((105-label.width)//2,(physical_h-label.height)//2))
-    header={'gamecube':['NINTENDO','GAMECUBE'],'wii':['Nintendo','Wii'],'wiiu':['Nintendo','Wii U'],'gba':['GAME BOY','ADVANCE'],
+    header={'gamecube':['NINTENDO','GAMECUBE'],'wii':['Nintendo','Wii'],'wiiu':['Nintendo','Wii U'],'vb':['VIRTUAL','BOY'],'gba':['GAME BOY','ADVANCE'],
       'gb':['GAME BOY'],'gbc':['GAME BOY','COLOR'],'nes':['NINTENDO','NES'],'snes':['SUPER','NINTENDO']}[platform]
     for i, word in enumerate(header):
         word_image = Image.new('RGBA',(max(1,int(draw.textlength(word,font=small))+2),24))

@@ -32,7 +32,7 @@ def main():
         return result.stdout.decode().strip()
     author=['-c','user.name='+identity('name'),'-c','user.email='+identity('email')]
     names={'nds':'Nintendo DS and DSi','n3ds':'Nintendo 3DS and New Nintendo 3DS','gamecube':'GameCube','wii':'Wii',
-      'gba':'Game Boy Advance','gb':'Game Boy','gbc':'Game Boy Color','nes':'NES and Famicom','snes':'SNES and Super Famicom'}
+      'gba':'Game Boy Advance','gb':'Game Boy','gbc':'Game Boy Color','nes':'NES and Famicom','snes':'SNES and Super Famicom','vb':'Virtual Boy'}
     report=out/'reports/publication.json'
     history=json.loads(report.read_text(encoding='utf8')) if report.exists() else {'batches':[]}
     for key in args.platforms:

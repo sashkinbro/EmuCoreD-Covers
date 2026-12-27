@@ -88,5 +88,14 @@
     "assets_pending": 0,
     "serials": 0,
     "title_collisions": 70
+  },
+  "vb": {
+    "catalog_games": 77,
+    "igdb_cover_available": 63,
+    "complete_assets": 63,
+    "missing_igdb_cover": 14,
+    "assets_pending": 0,
+    "serials": 0,
+    "title_collisions": 0
   }
 }

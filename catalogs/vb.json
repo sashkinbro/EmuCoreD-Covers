@@ -1,0 +1,2439 @@
+{
+  "schema_version": 1,
+  "platform": "vb",
+  "igdb_platform_id": 87,
+  "igdb_platform_ids": [
+    87
+  ],
+  "platform_name": "Virtual Boy",
+  "source": "https://api.igdb.com/v4/games",
+  "catalog_complete": true,
+  "last_id": 428754,
+  "games": [
+    {
+      "id": 1696,
+      "alternative_names": [
+        {
+          "id": 62349,
+          "comment": "Japanese title - translated",
+          "name": "Virtual Boy Wario Land: Secret Treasure of the Awazon"
+        },
+        {
+          "id": 62350,
+          "comment": "Japanese title - romanization",
+          "name": "Virtual Boy Wario Land: Awazon no Hihou"
+        },
+        {
+          "id": 290962,
+          "comment": "Alternative title",
+          "name": "Wario Land"
+        }
+      ],
+      "cover": {
+        "id": 89013,
+        "image_id": "co1wol",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co1wol.jpg"
+      },
+      "name": "Virtual Boy Wario Land",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931681,
+          "date": 817776000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 931682,
+          "date": 817430400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "virtual-boy-wario-land",
+      "updated_at": 1797351728,
+      "url": "https://www.igdb.com/games/virtual-boy-wario-land",
+      "game_type": 0
+    },
+    {
+      "id": 20381,
+      "cover": {
+        "id": 430503,
+        "image_id": "co986f",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co986f.jpg"
+      },
+      "name": "Galactic Pinball",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 548945,
+          "date": 808358400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 548946,
+          "date": 806284800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 548947,
+          "date": 809913600,
+          "platform": 87,
+          "release_region": {
+            "id": 10,
+            "region": "brazil"
+          }
+        }
+      ],
+      "slug": "galactic-pinball",
+      "updated_at": 1796361853,
+      "url": "https://www.igdb.com/games/galactic-pinball",
+      "game_type": 0
+    },
+    {
+      "id": 20382,
+      "alternative_names": [
+        {
+          "id": 115546,
+          "comment": "Korean title - romanization",
+          "name": "T&E Virtual Golf"
+        }
+      ],
+      "cover": {
+        "id": 437830,
+        "image_id": "co9dty",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9dty.jpg"
+      },
+      "name": "Golf",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931671,
+          "date": 815184000,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 931672,
+          "date": 815788800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "golf--2",
+      "updated_at": 1789108102,
+      "url": "https://www.igdb.com/games/golf--2",
+      "game_type": 0
+    },
+    {
+      "id": 20383,
+      "alternative_names": [
+        {
+          "id": 115559,
+          "comment": "Japanese title - romanization",
+          "name": "Insmouse no Yakata"
+        },
+        {
+          "id": 140020,
+          "comment": "Alternative title",
+          "name": "House of Insmouse"
+        },
+        {
+          "id": 251711,
+          "comment": "Japanese title - romanization",
+          "name": "Innsmouth no Yakata"
+        }
+      ],
+      "cover": {
+        "id": 567783,
+        "image_id": "coc63r",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coc63r.jpg"
+      },
+      "name": "The Mansion of Innsmouth",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 511659,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 864584,
+          "date": 813542400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "the-mansion-of-innsmouth",
+      "updated_at": 1797751471,
+      "url": "https://www.igdb.com/games/the-mansion-of-innsmouth",
+      "game_type": 0
+    },
+    {
+      "id": 20384,
+      "alternative_names": [
+        {
+          "id": 37962,
+          "comment": "Japanese title - romanization",
+          "name": "Jack Bros. no Meirô de Hiihoo!"
+        },
+        {
+          "id": 146717,
+          "comment": "Japanese title - romanization",
+          "name": "Jack Bros. no Meiro de Hiihoo!"
+        }
+      ],
+      "cover": {
+        "id": 437473,
+        "image_id": "co9dk1",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9dk1.jpg"
+      },
+      "name": "Jack Bros.",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931696,
+          "date": 814147200,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 931697,
+          "date": 812332800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "jack-bros",
+      "updated_at": 1797249604,
+      "url": "https://www.igdb.com/games/jack-bros",
+      "game_type": 0
+    },
+    {
+      "id": 20385,
+      "alternative_names": [
+        {
+          "id": 32143,
+          "comment": "Japanese title - romanization",
+          "name": "Mario Kurasshu"
+        }
+      ],
+      "cover": {
+        "id": 100102,
+        "image_id": "co258m",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co258m.jpg"
+      },
+      "name": "Mario Clash",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931685,
+          "date": 812505600,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 931686,
+          "date": 812246400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "mario-clash",
+      "updated_at": 1797257903,
+      "url": "https://www.igdb.com/games/mario-clash",
+      "game_type": 0
+    },
+    {
+      "id": 20386,
+      "alternative_names": [
+        {
+          "id": 120911,
+          "comment": "Working title",
+          "name": "Mario's Dream Tennis"
+        }
+      ],
+      "cover": {
+        "id": 99911,
+        "image_id": "co253b",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co253b.jpg"
+      },
+      "name": "Mario's Tennis",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931687,
+          "date": 808963200,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 931688,
+          "date": 806284800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "marios-tennis",
+      "updated_at": 1797416658,
+      "url": "https://www.igdb.com/games/marios-tennis",
+      "game_type": 0
+    },
+    {
+      "id": 20387,
+      "cover": {
+        "id": 485607,
+        "image_id": "coaep3",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coaep3.jpg"
+      },
+      "name": "Nester's Funky Bowling",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 795040,
+          "date": 824342400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "nesters-funky-bowling",
+      "updated_at": 1797506647,
+      "url": "https://www.igdb.com/games/nesters-funky-bowling",
+      "game_type": 0
+    },
+    {
+      "id": 20388,
+      "alternative_names": [
+        {
+          "id": 70615,
+          "comment": "Japanese title - romanization",
+          "name": "Tobidase! Panibon"
+        }
+      ],
+      "cover": {
+        "id": 282737,
+        "image_id": "co625t",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co625t.jpg"
+      },
+      "name": "Panic Bomber",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 53723,
+          "date": 817776000,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 53722,
+          "date": 806284800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "panic-bomber",
+      "updated_at": 1796891328,
+      "url": "https://www.igdb.com/games/panic-bomber",
+      "game_type": 0
+    },
+    {
+      "id": 20790,
+      "alternative_names": [
+        {
+          "id": 6982,
+          "comment": "Japanese title",
+          "name": "Red Alarm: Virtual 3D Shooting Game"
+        }
+      ],
+      "cover": {
+        "id": 430537,
+        "image_id": "co987d",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co987d.jpg"
+      },
+      "name": "Red Alarm",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 548942,
+          "date": 806284800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 548943,
+          "date": 808358400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 548944,
+          "date": 809913600,
+          "platform": 87,
+          "release_region": {
+            "id": 10,
+            "region": "brazil"
+          }
+        }
+      ],
+      "slug": "red-alarm",
+      "updated_at": 1796451890,
+      "url": "https://www.igdb.com/games/red-alarm",
+      "game_type": 0
+    },
+    {
+      "id": 20791,
+      "alternative_names": [
+        {
+          "id": 115618,
+          "comment": "Japanese title - original",
+          "name": "SDガンダム Dimension War"
+        }
+      ],
+      "cover": {
+        "id": 404190,
+        "image_id": "co8nvi",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8nvi.jpg"
+      },
+      "name": "SD Gundam: Dimension War",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 53931,
+          "date": 819590400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "sd-gundam-dimension-war",
+      "updated_at": 1797274643,
+      "url": "https://www.igdb.com/games/sd-gundam-dimension-war",
+      "game_type": 0
+    },
+    {
+      "id": 20792,
+      "cover": {
+        "id": 299014,
+        "image_id": "co6epy",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6epy.jpg"
+      },
+      "name": "Space Invaders: Virtual Collection",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931702,
+          "date": 817776000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "space-invaders-virtual-collection",
+      "updated_at": 1797236688,
+      "url": "https://www.igdb.com/games/space-invaders-virtual-collection",
+      "game_type": 0
+    },
+    {
+      "id": 20793,
+      "cover": {
+        "id": 314597,
+        "image_id": "co6qqt",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqt.jpg"
+      },
+      "name": "Space Squash",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 53933,
+          "date": 812332800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "space-squash",
+      "updated_at": 1797328715,
+      "url": "https://www.igdb.com/games/space-squash",
+      "game_type": 0
+    },
+    {
+      "id": 20984,
+      "cover": {
+        "id": 437464,
+        "image_id": "co9djs",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9djs.jpg"
+      },
+      "name": "Teleroboxer",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 548939,
+          "date": 806284800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 548940,
+          "date": 808358400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 548941,
+          "date": 809913600,
+          "platform": 87,
+          "release_region": {
+            "id": 10,
+            "region": "brazil"
+          }
+        }
+      ],
+      "slug": "teleroboxer",
+      "updated_at": 1796631876,
+      "url": "https://www.igdb.com/games/teleroboxer",
+      "game_type": 0
+    },
+    {
+      "id": 20985,
+      "cover": {
+        "id": 556736,
+        "image_id": "cobxkw",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobxkw.jpg"
+      },
+      "name": "V-Tetris",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931706,
+          "date": 809308800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "v-tetris",
+      "updated_at": 1796117102,
+      "url": "https://www.igdb.com/games/v-tetris",
+      "game_type": 0
+    },
+    {
+      "id": 20986,
+      "alternative_names": [
+        {
+          "id": 62379,
+          "comment": "Japanese title - romanization",
+          "name": "Vertical Force"
+        }
+      ],
+      "cover": {
+        "id": 314595,
+        "image_id": "co6qqr",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqr.jpg"
+      },
+      "name": "Vertical Force",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931704,
+          "date": 808185600,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 931705,
+          "date": 820368000,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "vertical-force",
+      "updated_at": 1798021447,
+      "url": "https://www.igdb.com/games/vertical-force",
+      "game_type": 0
+    },
+    {
+      "id": 20987,
+      "cover": {
+        "id": 161089,
+        "image_id": "co3gap",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co3gap.jpg"
+      },
+      "name": "Waterworld",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 54021,
+          "date": 819504000,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "waterworld",
+      "updated_at": 1796901868,
+      "url": "https://www.igdb.com/games/waterworld",
+      "game_type": 0
+    },
+    {
+      "id": 20988,
+      "cover": {
+        "id": 314600,
+        "image_id": "co6qqw",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqw.jpg"
+      },
+      "name": "Virtual Bowling",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 931711,
+          "date": 819590400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-bowling",
+      "updated_at": 1796387083,
+      "url": "https://www.igdb.com/games/virtual-bowling",
+      "game_type": 0
+    },
+    {
+      "id": 20989,
+      "cover": {
+        "id": 233312,
+        "image_id": "co500w",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co500w.jpg"
+      },
+      "name": "Virtual Lab",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 54023,
+          "date": 818380800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-lab",
+      "updated_at": 1794662735,
+      "url": "https://www.igdb.com/games/virtual-lab",
+      "game_type": 0
+    },
+    {
+      "id": 50595,
+      "cover": {
+        "id": 323124,
+        "image_id": "co6xbo",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6xbo.jpg"
+      },
+      "name": "Space Pinball",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 502624,
+          "date": 820368000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "space-pinball",
+      "updated_at": 1792553332,
+      "url": "https://www.igdb.com/games/space-pinball",
+      "game_type": 0
+    },
+    {
+      "id": 50596,
+      "alternative_names": [
+        {
+          "id": 177136,
+          "comment": "Alternative spelling",
+          "name": "Bound High!"
+        }
+      ],
+      "cover": {
+        "id": 472781,
+        "image_id": "coa4st",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa4st.jpg"
+      },
+      "name": "Bound High",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 490790,
+          "date": 841017600,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 490791,
+          "date": 841017600,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "bound-high",
+      "updated_at": 1794544396,
+      "url": "https://www.igdb.com/games/bound-high",
+      "game_type": 0
+    },
+    {
+      "id": 50597,
+      "cover": {
+        "id": 304413,
+        "image_id": "co6ivx",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6ivx.jpg"
+      },
+      "name": "Virtual Fishing",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 511661,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        },
+        {
+          "id": 931714,
+          "date": 815616000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-fishing",
+      "updated_at": 1797268816,
+      "url": "https://www.igdb.com/games/virtual-fishing",
+      "game_type": 0
+    },
+    {
+      "id": 76124,
+      "alternative_names": [
+        {
+          "id": 62351,
+          "comment": "Japanese title - romanization",
+          "name": "Virtual Pro Yakyuu '95"
+        }
+      ],
+      "cover": {
+        "id": 314593,
+        "image_id": "co6qqp",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqp.jpg"
+      },
+      "name": "Virtual League Baseball",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 217638,
+          "date": 808099200,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 217637,
+          "date": 810777600,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "virtual-league-baseball",
+      "updated_at": 1789072275,
+      "url": "https://www.igdb.com/games/virtual-league-baseball",
+      "game_type": 0
+    },
+    {
+      "id": 78517,
+      "cover": {
+        "id": 314592,
+        "image_id": "co6qqo",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqo.jpg"
+      },
+      "name": "GoSub",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523659,
+          "date": 1262217600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "gosub",
+      "updated_at": 1791034689,
+      "url": "https://www.igdb.com/games/gosub",
+      "game_type": 0
+    },
+    {
+      "id": 84680,
+      "alternative_names": [
+        {
+          "id": 76162,
+          "comment": "Japanese title - romanization",
+          "name": "PolygoBlock"
+        },
+        {
+          "id": 76163,
+          "comment": "Alternative spelling",
+          "name": "3D Tetris"
+        },
+        {
+          "id": 76159,
+          "comment": "Japanese title - translated",
+          "name": "Polygon Block"
+        },
+        {
+          "id": 260941,
+          "comment": "Working title",
+          "name": "ポリゴブロック"
+        }
+      ],
+      "cover": {
+        "id": 378826,
+        "image_id": "co84ay",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co84ay.jpg"
+      },
+      "name": "3-D Tetris",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 511660,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        },
+        {
+          "id": 634027,
+          "date": 827452800,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "3-d-tetris",
+      "updated_at": 1797237158,
+      "url": "https://www.igdb.com/games/3-d-tetris",
+      "game_type": 0
+    },
+    {
+      "id": 100054,
+      "alternative_names": [
+        {
+          "id": 141705,
+          "comment": "Stylized title",
+          "name": "BLOX"
+        }
+      ],
+      "cover": {
+        "id": 335559,
+        "image_id": "co76x3",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co76x3.jpg"
+      },
+      "name": "Blox",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523652,
+          "date": 1066262400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "blox--1",
+      "updated_at": 1789080108,
+      "url": "https://www.igdb.com/games/blox--1",
+      "game_type": 0
+    },
+    {
+      "id": 120977,
+      "cover": {
+        "id": 107966,
+        "image_id": "co2bb2",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co2bb2.jpg"
+      },
+      "name": "Red Square",
+      "platforms": [
+        87,
+        6
+      ],
+      "release_dates": [
+        {
+          "id": 201786,
+          "date": 1561766400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "red-square",
+      "updated_at": 1795628549,
+      "url": "https://www.igdb.com/games/red-square",
+      "game_type": 0
+    },
+    {
+      "id": 140879,
+      "alternative_names": [
+        {
+          "id": 52039,
+          "comment": "Japanese title - romanization",
+          "name": "Niko-chan Battle"
+        }
+      ],
+      "cover": {
+        "id": 119530,
+        "image_id": "co2k8a",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co2k8a.jpg"
+      },
+      "name": "Faceball",
+      "parent_game": 19701,
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 1016362,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "faceball",
+      "updated_at": 1798181950,
+      "url": "https://www.igdb.com/games/faceball",
+      "game_type": 11
+    },
+    {
+      "id": 165164,
+      "cover": {
+        "id": 363019,
+        "image_id": "co7s3v",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7s3v.jpg"
+      },
+      "name": "VB Mario Kart",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 945772,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "vb-mario-kart",
+      "updated_at": 1789850498,
+      "url": "https://www.igdb.com/games/vb-mario-kart",
+      "game_type": 0
+    },
+    {
+      "id": 175949,
+      "alternative_names": [
+        {
+          "id": 76140,
+          "comment": "Alternative title",
+          "name": "Virtual Boy Mario Land"
+        },
+        {
+          "id": 79894,
+          "comment": "Alternative title",
+          "name": "Mario Adventure"
+        }
+      ],
+      "cover": {
+        "id": 187088,
+        "image_id": "co40cw",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co40cw.jpg"
+      },
+      "name": "VB Mario Land",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 945773,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "vb-mario-land",
+      "updated_at": 1797572916,
+      "url": "https://www.igdb.com/games/vb-mario-land",
+      "game_type": 0
+    },
+    {
+      "id": 176043,
+      "alternative_names": [
+        {
+          "id": 75901,
+          "comment": "Alternative title",
+          "name": "G-Zero"
+        }
+      ],
+      "cover": {
+        "id": 530619,
+        "image_id": "cobdff",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/cobdff.jpg"
+      },
+      "name": "Zero Racers",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 864438,
+          "date": 851990400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 950477,
+          "date": 1785801600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "zero-racers",
+      "updated_at": 1793158972,
+      "url": "https://www.igdb.com/games/zero-racers",
+      "game_type": 0
+    },
+    {
+      "id": 176044,
+      "alternative_names": [
+        {
+          "id": 287025,
+          "comment": "Japanese title - romanization",
+          "name": "Dragon Hopper"
+        },
+        {
+          "id": 287026,
+          "comment": "Alternative title",
+          "name": "D-Hopper"
+        }
+      ],
+      "cover": {
+        "id": 353732,
+        "image_id": "co7kxw",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7kxw.jpg"
+      },
+      "name": "Dragon Hopper",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 864437,
+          "date": 851990400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 950491,
+          "date": 1785801600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "dragon-hopper",
+      "updated_at": 1797482734,
+      "url": "https://www.igdb.com/games/dragon-hopper",
+      "game_type": 0
+    },
+    {
+      "id": 176045,
+      "name": "GoldenEye",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 945743,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "goldeneye",
+      "updated_at": 1796449474,
+      "url": "https://www.igdb.com/games/goldeneye",
+      "game_type": 0
+    },
+    {
+      "id": 187969,
+      "name": "F1 Racers",
+      "platforms": [
+        87
+      ],
+      "slug": "f1-racers",
+      "updated_at": 1794778122,
+      "url": "https://www.igdb.com/games/f1-racers",
+      "game_type": 0
+    },
+    {
+      "id": 195211,
+      "cover": {
+        "id": 223791,
+        "image_id": "co4sof",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co4sof.jpg"
+      },
+      "name": "Mario Kart: Virtual Cup",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 351211,
+          "date": 1222732800,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "mario-kart-virtual-cup",
+      "updated_at": 1789069550,
+      "url": "https://www.igdb.com/games/mario-kart-virtual-cup",
+      "game_type": 0
+    },
+    {
+      "id": 195212,
+      "cover": {
+        "id": 214597,
+        "image_id": "co4ll1",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co4ll1.jpg"
+      },
+      "name": "Hyper Fighting",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 351212,
+          "date": 1412121600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "hyper-fighting",
+      "updated_at": 1791665165,
+      "url": "https://www.igdb.com/games/hyper-fighting",
+      "game_type": 0
+    },
+    {
+      "id": 215380,
+      "cover": {
+        "id": 240961,
+        "image_id": "co55xd",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co55xd.jpg"
+      },
+      "name": "Castle of Doom",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523653,
+          "date": 1297123200,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "castle-of-doom",
+      "updated_at": 1797482916,
+      "url": "https://www.igdb.com/games/castle-of-doom",
+      "game_type": 0
+    },
+    {
+      "id": 215766,
+      "cover": {
+        "id": 241405,
+        "image_id": "co569p",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co569p.jpg"
+      },
+      "name": "Advanced Pasta Cooking Simulator",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523651,
+          "date": 1364774400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "advanced-pasta-cooking-simulator",
+      "updated_at": 1798267625,
+      "url": "https://www.igdb.com/games/advanced-pasta-cooking-simulator",
+      "game_type": 0
+    },
+    {
+      "id": 218068,
+      "cover": {
+        "id": 314591,
+        "image_id": "co6qqn",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqn.jpg"
+      },
+      "name": "Fishbone",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523654,
+          "date": 1356912000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "fishbone",
+      "updated_at": 1796273489,
+      "url": "https://www.igdb.com/games/fishbone",
+      "game_type": 0
+    },
+    {
+      "id": 218083,
+      "cover": {
+        "id": 363015,
+        "image_id": "co7s3r",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7s3r.jpg"
+      },
+      "name": "Game Hero",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523657,
+          "date": 1330473600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "game-hero",
+      "updated_at": 1798228193,
+      "url": "https://www.igdb.com/games/game-hero",
+      "game_type": 0
+    },
+    {
+      "id": 219419,
+      "cover": {
+        "id": 478499,
+        "image_id": "coa97n",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa97n.jpg"
+      },
+      "name": "Flappy Cheep Cheep",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523656,
+          "date": 1393545600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "flappy-cheep-cheep",
+      "updated_at": 1796298584,
+      "url": "https://www.igdb.com/games/flappy-cheep-cheep",
+      "game_type": 0
+    },
+    {
+      "id": 223851,
+      "cover": {
+        "id": 267115,
+        "image_id": "co5q3v",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co5q3v.jpg"
+      },
+      "name": "VB Racing",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523667,
+          "date": 1222819200,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "vb-racing",
+      "updated_at": 1796183695,
+      "url": "https://www.igdb.com/games/vb-racing",
+      "game_type": 0
+    },
+    {
+      "id": 231505,
+      "cover": {
+        "id": 472809,
+        "image_id": "coa4tl",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa4tl.jpg"
+      },
+      "name": "Out of the Deathmount",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771836,
+          "date": 825638400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "out-of-the-deathmount",
+      "updated_at": 1797212958,
+      "url": "https://www.igdb.com/games/out-of-the-deathmount",
+      "game_type": 0
+    },
+    {
+      "id": 231506,
+      "alternative_names": [
+        {
+          "id": 120498,
+          "comment": "Japanese title - translated",
+          "name": "Flying Henry"
+        }
+      ],
+      "name": "Sora Tobu Henry",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771856,
+          "date": 818985600,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "sora-tobu-henry",
+      "updated_at": 1796698195,
+      "url": "https://www.igdb.com/games/sora-tobu-henry",
+      "game_type": 0
+    },
+    {
+      "id": 231512,
+      "alternative_names": [
+        {
+          "id": 120507,
+          "comment": "Japanese title - translated",
+          "name": "Doraemon: Nobita’s Pounding Heart! Ghostland"
+        }
+      ],
+      "cover": {
+        "id": 472810,
+        "image_id": "coa4tm",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa4tm.jpg"
+      },
+      "name": "Doraemon: Nobita no Doki-doki! Obake Land",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771850,
+          "date": 825638400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "doraemon-nobita-no-doki-doki-obake-land",
+      "updated_at": 1752725028,
+      "url": "https://www.igdb.com/games/doraemon-nobita-no-doki-doki-obake-land",
+      "game_type": 0
+    },
+    {
+      "id": 231513,
+      "cover": {
+        "id": 363014,
+        "image_id": "co7s3q",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7s3q.jpg"
+      },
+      "name": "Mario Bros. VB",
+      "parent_game": 3105,
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 945750,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "mario-bros-vb",
+      "updated_at": 1796723342,
+      "url": "https://www.igdb.com/games/mario-bros-vb",
+      "game_type": 8
+    },
+    {
+      "id": 231515,
+      "cover": {
+        "id": 280429,
+        "image_id": "co60dp",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co60dp.jpg"
+      },
+      "name": "Virtual Jockey",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 438847,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-jockey",
+      "updated_at": 1798113820,
+      "url": "https://www.igdb.com/games/virtual-jockey",
+      "game_type": 0
+    },
+    {
+      "id": 231517,
+      "alternative_names": [
+        {
+          "id": 120508,
+          "comment": "Alternative title",
+          "name": "Virtual Battle Ball"
+        },
+        {
+          "id": 120509,
+          "comment": "Alternative title",
+          "name": "Virtual Handball"
+        }
+      ],
+      "name": "Virtual Dodgeball",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 438849,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "virtual-dodgeball",
+      "updated_at": 1798292937,
+      "url": "https://www.igdb.com/games/virtual-dodgeball",
+      "game_type": 0
+    },
+    {
+      "id": 231519,
+      "alternative_names": [
+        {
+          "id": 120512,
+          "comment": "Alternative spelling",
+          "name": "Shin Nihon Pro Wrestling Gekitou Densetsu"
+        },
+        {
+          "id": 144067,
+          "comment": "Japanese title - translated",
+          "name": "New Japan Pro Wrestling: Fierce Fighting Legends"
+        }
+      ],
+      "cover": {
+        "id": 472812,
+        "image_id": "coa4to",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa4to.jpg"
+      },
+      "name": "Shin Nippon Pro Wrestling: Gekitou Densetsu",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 537437,
+          "date": 817776000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "shin-nippon-pro-wrestling-gekitou-densetsu",
+      "updated_at": 1796658748,
+      "url": "https://www.igdb.com/games/shin-nippon-pro-wrestling-gekitou-densetsu",
+      "game_type": 0
+    },
+    {
+      "id": 231523,
+      "cover": {
+        "id": 280387,
+        "image_id": "co60cj",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co60cj.jpg"
+      },
+      "name": "Virtual Block",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 484751,
+          "date": 817776000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-block",
+      "updated_at": 1798228173,
+      "url": "https://www.igdb.com/games/virtual-block",
+      "game_type": 0
+    },
+    {
+      "id": 231525,
+      "name": "Wangan Sensen Red City",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 490901,
+          "date": 851990400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "wangan-sensen-red-city",
+      "updated_at": 1797889541,
+      "url": "https://www.igdb.com/games/wangan-sensen-red-city",
+      "game_type": 0
+    },
+    {
+      "id": 234006,
+      "cover": {
+        "id": 314590,
+        "image_id": "co6qqm",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqm.jpg"
+      },
+      "name": "Virtual Bomberman",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 490902,
+          "date": 825552000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-bomberman",
+      "updated_at": 1796453350,
+      "url": "https://www.igdb.com/games/virtual-bomberman",
+      "game_type": 0
+    },
+    {
+      "id": 234084,
+      "alternative_names": [
+        {
+          "id": 146887,
+          "comment": "Alternative title",
+          "name": "Donkey Kong Country 2"
+        },
+        {
+          "id": 146888,
+          "comment": "Alternative title",
+          "name": "Donkey Kong Country Virtual Boy"
+        },
+        {
+          "id": 136828,
+          "comment": "Alternative title",
+          "name": "DKC VB"
+        }
+      ],
+      "cover": {
+        "id": 363018,
+        "image_id": "co7s3u",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7s3u.jpg"
+      },
+      "name": "Donkey Kong Country",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 558378,
+          "date": 820368000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "donkey-kong-country--3",
+      "updated_at": 1797598138,
+      "url": "https://www.igdb.com/games/donkey-kong-country--3",
+      "game_type": 0
+    },
+    {
+      "id": 234085,
+      "name": "Galaxian3",
+      "parent_game": 140478,
+      "platforms": [
+        87
+      ],
+      "slug": "galaxian3--1",
+      "updated_at": 1705303875,
+      "url": "https://www.igdb.com/games/galaxian3--1",
+      "game_type": 11
+    },
+    {
+      "id": 234086,
+      "cover": {
+        "id": 363016,
+        "image_id": "co7s3s",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7s3s.jpg"
+      },
+      "name": "Genjin Show: Tobidase! VB Genjin",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 473720,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "genjin-show-tobidase-vb-genjin",
+      "updated_at": 1708407203,
+      "url": "https://www.igdb.com/games/genjin-show-tobidase-vb-genjin",
+      "game_type": 0
+    },
+    {
+      "id": 234087,
+      "name": "Intercept",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 473721,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "intercept",
+      "updated_at": 1797868193,
+      "url": "https://www.igdb.com/games/intercept",
+      "game_type": 0
+    },
+    {
+      "id": 234088,
+      "name": "Invincible Iron Man Gagaga-In",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 473722,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "invincible-iron-man-gagaga-in",
+      "updated_at": 1791305632,
+      "url": "https://www.igdb.com/games/invincible-iron-man-gagaga-in",
+      "game_type": 0
+    },
+    {
+      "id": 234089,
+      "alternative_names": [
+        {
+          "id": 177120,
+          "comment": "Alternative title",
+          "name": "J.League 3D Stadium"
+        }
+      ],
+      "name": "J.League 3D Stage",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 473723,
+          "date": 827280000,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "jleague-3d-stage",
+      "updated_at": 1789062755,
+      "url": "https://www.igdb.com/games/jleague-3d-stage",
+      "game_type": 0
+    },
+    {
+      "id": 234090,
+      "cover": {
+        "id": 379810,
+        "image_id": "co852a",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co852a.jpg"
+      },
+      "name": "Mighty Morphin Power Rangers",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 490905,
+          "date": 851990400,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "mighty-morphin-power-rangers--5",
+      "updated_at": 1798138362,
+      "url": "https://www.igdb.com/games/mighty-morphin-power-rangers--5",
+      "game_type": 0
+    },
+    {
+      "id": 248824,
+      "cover": {
+        "id": 313290,
+        "image_id": "co6pqi",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6pqi.jpg"
+      },
+      "name": "Worms",
+      "parent_game": 9331,
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 511589,
+          "date": 820368000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "worms--4",
+      "updated_at": 1796495674,
+      "url": "https://www.igdb.com/games/worms--4",
+      "game_type": 11
+    },
+    {
+      "id": 255850,
+      "cover": {
+        "id": 314603,
+        "image_id": "co6qqz",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co6qqz.jpg"
+      },
+      "name": "Virtual WarZone",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 488806,
+          "date": 1688515200,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "virtual-warzone",
+      "updated_at": 1796208723,
+      "url": "https://www.igdb.com/games/virtual-warzone",
+      "game_type": 0
+    },
+    {
+      "id": 267567,
+      "cover": {
+        "id": 331658,
+        "image_id": "co73wq",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co73wq.jpg"
+      },
+      "name": "Soviet Union 2010",
+      "platforms": [
+        87,
+        274,
+        13
+      ],
+      "release_dates": [
+        {
+          "id": 517689,
+          "date": 1288569600,
+          "platform": 274,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 517690,
+          "date": 1288569600,
+          "platform": 13,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        },
+        {
+          "id": 517691,
+          "date": 1288569600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "soviet-union-2010",
+      "updated_at": 1789055908,
+      "url": "https://www.igdb.com/games/soviet-union-2010",
+      "game_type": 0
+    },
+    {
+      "id": 268507,
+      "cover": {
+        "id": 335558,
+        "image_id": "co76x2",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co76x2.jpg"
+      },
+      "name": "3D Crosswords",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523649,
+          "date": 1393545600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "3d-crosswords",
+      "updated_at": 1696553082,
+      "url": "https://www.igdb.com/games/3d-crosswords",
+      "game_type": 0
+    },
+    {
+      "id": 270441,
+      "cover": {
+        "id": 335560,
+        "image_id": "co76x4",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co76x4.jpg"
+      },
+      "name": "Hamburgers En Route to Switzerland",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523661,
+          "date": 1609027200,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "hamburgers-en-route-to-switzerland",
+      "updated_at": 1696553602,
+      "url": "https://www.igdb.com/games/hamburgers-en-route-to-switzerland",
+      "game_type": 0
+    },
+    {
+      "id": 270443,
+      "cover": {
+        "id": 335562,
+        "image_id": "co76x6",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co76x6.jpg"
+      },
+      "name": "Pineapple 64",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523666,
+          "date": 1451520000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "pineapple-64",
+      "updated_at": 1789042292,
+      "url": "https://www.igdb.com/games/pineapple-64",
+      "game_type": 0
+    },
+    {
+      "id": 270444,
+      "cover": {
+        "id": 335563,
+        "image_id": "co76x7",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co76x7.jpg"
+      },
+      "name": "VUE Snake",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 523668,
+          "date": 1262217600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "vue-snake",
+      "updated_at": 1696553603,
+      "url": "https://www.igdb.com/games/vue-snake",
+      "game_type": 0
+    },
+    {
+      "id": 282359,
+      "alternative_names": [
+        {
+          "id": 145855,
+          "comment": "Stylized title",
+          "name": "BLOX 2"
+        }
+      ],
+      "cover": {
+        "id": 419568,
+        "image_id": "co8zqo",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co8zqo.jpg"
+      },
+      "name": "Blox 2",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 551990,
+          "date": 1262217600,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "blox-2",
+      "updated_at": 1789084774,
+      "url": "https://www.igdb.com/games/blox-2",
+      "game_type": 0
+    },
+    {
+      "id": 287384,
+      "cover": {
+        "id": 364146,
+        "image_id": "co7sz6",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co7sz6.jpg"
+      },
+      "name": "Chris's Casino",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 565687,
+          "date": 1560470400,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "chriss-casino",
+      "updated_at": 1796633731,
+      "url": "https://www.igdb.com/games/chriss-casino",
+      "game_type": 0
+    },
+    {
+      "id": 308046,
+      "cover": {
+        "id": 460450,
+        "image_id": "co9vaa",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/co9vaa.jpg"
+      },
+      "name": "Star Fox",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 616215,
+          "date": 820368000,
+          "platform": 87,
+          "release_region": {
+            "id": 2,
+            "region": "north_america"
+          }
+        }
+      ],
+      "slug": "star-fox--4",
+      "updated_at": 1796453849,
+      "url": "https://www.igdb.com/games/star-fox--4",
+      "game_type": 0
+    },
+    {
+      "id": 345624,
+      "name": "Snatcher",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 747466,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "snatcher--2",
+      "updated_at": 1748483183,
+      "url": "https://www.igdb.com/games/snatcher--2",
+      "game_type": 0
+    },
+    {
+      "id": 355111,
+      "name": "Proteus Zone",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771678,
+          "date": 825638400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "proteus-zone",
+      "updated_at": 1752713467,
+      "url": "https://www.igdb.com/games/proteus-zone",
+      "game_type": 0
+    },
+    {
+      "id": 355117,
+      "name": "Virtual Gunman",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771694,
+          "date": 825638400,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-gunman",
+      "updated_at": 1796479346,
+      "url": "https://www.igdb.com/games/virtual-gunman",
+      "game_type": 0
+    },
+    {
+      "id": 355119,
+      "cover": {
+        "id": 472814,
+        "image_id": "coa4tq",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/coa4tq.jpg"
+      },
+      "name": "Virtual Double Yakuman",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 771858,
+          "date": 823132800,
+          "platform": 87,
+          "release_region": {
+            "id": 5,
+            "region": "japan"
+          }
+        }
+      ],
+      "slug": "virtual-double-yakuman",
+      "updated_at": 1796659699,
+      "url": "https://www.igdb.com/games/virtual-double-yakuman",
+      "game_type": 0
+    },
+    {
+      "id": 355925,
+      "name": "Virtual Tank",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 773552,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "virtual-tank",
+      "updated_at": 1753163092,
+      "url": "https://www.igdb.com/games/virtual-tank",
+      "game_type": 0
+    },
+    {
+      "id": 404414,
+      "name": "Soviet Union 2011",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 921950,
+          "date": 1341532800,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "soviet-union-2011",
+      "updated_at": 1796569651,
+      "url": "https://www.igdb.com/games/soviet-union-2011",
+      "game_type": 0
+    },
+    {
+      "id": 411849,
+      "cover": {
+        "id": 587738,
+        "image_id": "cocli2",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/cocli2.jpg"
+      },
+      "name": "Virtual Picross",
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 947833,
+          "date": 1753056000,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "virtual-picross--1",
+      "updated_at": 1787427038,
+      "url": "https://www.igdb.com/games/virtual-picross--1",
+      "game_type": 0
+    },
+    {
+      "id": 428754,
+      "cover": {
+        "id": 622003,
+        "image_id": "codbxv",
+        "url": "//images.igdb.com/igdb/image/upload/t_thumb/codbxv.jpg"
+      },
+      "name": "Faceball Remastered",
+      "parent_game": 140879,
+      "platforms": [
+        87
+      ],
+      "release_dates": [
+        {
+          "id": 988222,
+          "date": 1367107200,
+          "platform": 87,
+          "release_region": {
+            "id": 8,
+            "region": "worldwide"
+          }
+        }
+      ],
+      "slug": "faceball-remastered",
+      "updated_at": 1797287375,
+      "url": "https://www.igdb.com/games/faceball-remastered",
+      "game_type": 5
+    }
+  ],
+  "retrieved_at": "2026-12-27T09:15:42Z",
+  "query": "fields id,name,slug,url,platforms,game_type,parent_game,alternative_names.name,alternative_names.comment,cover.id,cover.image_id,cover.url,release_dates.id,release_dates.platform,release_dates.release_region.region,release_dates.date,version_parent,version_title,updated_at; where platforms = (87) & id > 0; sort id asc; limit 500;"
+}

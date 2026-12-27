@@ -62,6 +62,11 @@
       "slug": "wiiu"
     },
     {
+      "id": 87,
+      "name": "Virtual Boy",
+      "slug": "virtualboy"
+    },
+    {
       "id": 19,
       "name": "Super Nintendo Entertainment System",
       "slug": "snes"

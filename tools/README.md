@@ -2,12 +2,12 @@
 
 `multiplatform_covers.py` exhaustively pages IGDB by increasing ID, round robin across
 Nintendo DS/DSi (20/159), Nintendo 3DS/New Nintendo 3DS (37/137), GameCube (21), Wii (5), Wii U (41), GBA (24), GB (33),
-GBC (22), NES/Family Computer (18/99) and SNES/Super Famicom (19/58). IDs were checked against the live IGDB platforms
+GBC (22), NES/Family Computer (18/99), SNES/Super Famicom (19/58) and Virtual Boy (87). IDs were checked against the live IGDB platforms
 endpoint. The separate original combined index and assets remain available.
 
 Use Python 3.11+ and install Pillow and numpy (verified with Pillow 12.3.0 and
 numpy 2.5.3). The two adjacent DS/3DS renderer
-modules are copies of the application's existing approved renderers. The eight
+modules are copies of the application's existing approved renderers. The nine
 additional systems reuse their perspective geometry, shadows, light/dark cases,
 and transparent 840x1080 WebP output. Their spine labels identify the correct
 platform. Their physical front quad follows the original scan aspect ratio,
